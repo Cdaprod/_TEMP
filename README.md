@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 Given that each component of your Core Data Archetype (CDA) system can be treated as both a standalone system (using submodules) and a Go package, you have a unique opportunity to design a highly modular, reusable, and scalable architecture. Let's outline a strategy to proceed with the remaining components while maintaining flexibility, consistency, and efficiency across your system.
 
 ### **Strategy for Proceeding with the Rest of the Components**
